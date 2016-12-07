@@ -1,0 +1,2 @@
+## ¿Que es Dev Ops?
+### DevOps es un término para un grupo de conceptos, que aunque no son nuevos, han experimentado un renacimiento y rápida propagación a través de la comunidad técnica. Como todo término de moda, (Cloud Compunting?), las personas tienen impresiones erradas y a veces contradictorias de lo que significa. Este artículo intenta dar una definición base de lo que DevOps representa.
